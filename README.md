@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="Expertify cover" width="100%" />
+<img src="assets/Expertify-cover-rounded.png" alt="Expertify cover" width="100%" />
 
 # Expertify
 
